@@ -1,5 +1,5 @@
 // Paste your deployed Google Apps Script Web App URL here after setup.
-const BITZADDY_FORM_ENDPOINT = "PASTE_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const BITZADDY_FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxhxuguu8xgMGmLmO6yMjxYqXW6Y-v_B54OTUmC8LmrNEZUt0GpZnVB2dHHKRuQtSGBGg/exec";
 
 const slides = [...document.querySelectorAll(".slide")];
 const dots = [...document.querySelectorAll(".dot")];
